@@ -10,7 +10,20 @@
 
 ## Storyboard Overview & Scene Architecture
 
-```mermaid
+```
+
+---
+
+## Visual Design System & Frontend Alignment
+* **Design Grounding**: Faithfully mirrors `public/cleo_platform.html` and 21st.dev dark-matter space aesthetics.
+* **Persistent Command Header**:
+  - `[C] CLEO` logomark + `MODIS C6.1 + VIIRS C2 HARMONIZER` badge + `0000-00-00 // 00:00:00 UTC` telemetry clock.
+  - Active module tab indicators dynamically shifting across scenes: `[1. Overview]`, `[2. Explore Map & AOI]`, `[3. Fire Calendar]`, `[5. Sensor Comparison]`.
+  - Provenance status pill: `NASA FIRMS SECURE LINK // 70 VERIFIED HOTSPOTS` with animated emerald pulse.
+* **Aerospace HUD Styling**:
+  - `.hud-bracket` tactical corner brackets from aerospace reconnaissance displays.
+  - `.metric-pin-stem` glowing telemetry drop pins (`#f59e0b`, `#f97316`, `#935af0`, `#10b981`).
+  - Dark matter cosmic nebulae (`#172090`, `#935af0`, `#f97316`) on `#03050a` space void.mermaid
 timeline
     title CLEO 28-Second Cinematic Documentary Timeline
     00:00 - 04:00 : Scene 1 - Earth's Fire Record : Planetary Orbit & Active Fire Hotspots
@@ -20,6 +33,19 @@ timeline
     20:00 - 26:00 : Scene 5 - The Burning-Activity Calendar : Heatmap Matrix, Active Cell-Days & MAD z-score
     26:00 - 28:00 : Scene 6 - Closing & Attribution : High Orbital Resolution, Wordmark & NASA FIRMS Credit
 ```
+
+---
+
+## Visual Design System & Frontend Alignment
+* **Design Grounding**: Faithfully mirrors `public/cleo_platform.html` and 21st.dev dark-matter space aesthetics.
+* **Persistent Command Header**:
+  - `[C] CLEO` logomark + `MODIS C6.1 + VIIRS C2 HARMONIZER` badge + `0000-00-00 // 00:00:00 UTC` telemetry clock.
+  - Active module tab indicators dynamically shifting across scenes: `[1. Overview]`, `[2. Explore Map & AOI]`, `[3. Fire Calendar]`, `[5. Sensor Comparison]`.
+  - Provenance status pill: `NASA FIRMS SECURE LINK // 70 VERIFIED HOTSPOTS` with animated emerald pulse.
+* **Aerospace HUD Styling**:
+  - `.hud-bracket` tactical corner brackets from aerospace reconnaissance displays.
+  - `.metric-pin-stem` glowing telemetry drop pins (`#f59e0b`, `#f97316`, `#935af0`, `#10b981`).
+  - Dark matter cosmic nebulae (`#172090`, `#935af0`, `#f97316`) on `#03050a` space void.
 
 ---
 
