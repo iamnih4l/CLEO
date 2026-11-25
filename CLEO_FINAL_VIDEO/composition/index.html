@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en" data-resolution="landscape">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=1920, height=1080" />
@@ -22,8 +23,15 @@
       --magenta: #f897fe;
       --emerald: #10b981;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body {
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
       width: 1920px;
       height: 1080px;
       overflow: hidden;
@@ -32,7 +40,10 @@
       color: var(--text-main);
       -webkit-font-smoothing: antialiased;
     }
-    .font-mono { font-family: 'JetBrains Mono', monospace; }
+
+    .font-mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
 
     #root {
       position: relative;
@@ -45,28 +56,40 @@
     /* 21st.dev Space Gradients & Nebulae (Reference Image 1) */
     .space-nebula-1 {
       position: absolute;
-      top: -15%; left: 8%; width: 900px; height: 900px;
+      top: -15%;
+      left: 8%;
+      width: 900px;
+      height: 900px;
       background: radial-gradient(circle, rgba(23, 32, 144, 0.28) 0%, rgba(72, 58, 204, 0.12) 40%, transparent 70%);
       filter: blur(80px);
       border-radius: 50%;
       pointer-events: none;
     }
+
     .space-nebula-2 {
       position: absolute;
-      top: 25%; right: -10%; width: 850px; height: 850px;
+      top: 25%;
+      right: -10%;
+      width: 850px;
+      height: 850px;
       background: radial-gradient(circle, rgba(147, 90, 240, 0.22) 0%, rgba(248, 151, 254, 0.08) 45%, transparent 70%);
       filter: blur(85px);
       border-radius: 50%;
       pointer-events: none;
     }
+
     .space-nebula-3 {
       position: absolute;
-      bottom: -15%; left: 30%; width: 950px; height: 950px;
+      bottom: -15%;
+      left: 30%;
+      width: 950px;
+      height: 950px;
       background: radial-gradient(circle, rgba(249, 115, 22, 0.15) 0%, rgba(239, 68, 68, 0.06) 40%, transparent 65%);
       filter: blur(80px);
       border-radius: 50%;
       pointer-events: none;
     }
+
     .topo-grid-overlay {
       position: absolute;
       inset: 0;
@@ -93,16 +116,19 @@
       flex-direction: column;
       justify-content: space-between;
     }
+
     .nav-upper-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
+
     .nav-brand-group {
       display: flex;
       align-items: center;
       gap: 14px;
     }
+
     .cleo-brand-icon {
       width: 38px;
       height: 38px;
@@ -114,12 +140,14 @@
       justify-content: center;
       box-shadow: 0 0 20px rgba(249, 115, 22, 0.35);
     }
+
     .cleo-brand-text {
       font-size: 18px;
       font-weight: 800;
       letter-spacing: 0.12em;
       color: #ffffff;
     }
+
     .cleo-sensor-badge {
       font-size: 11px;
       font-weight: 600;
@@ -130,6 +158,7 @@
       color: #d8b4fe;
       border: 1px solid rgba(147, 90, 240, 0.35);
     }
+
     .nav-status-pill {
       display: flex;
       align-items: center;
@@ -143,6 +172,7 @@
       font-weight: 600;
       box-shadow: 0 0 15px rgba(16, 185, 129, 0.2);
     }
+
     .nav-status-dot {
       width: 8px;
       height: 8px;
@@ -150,6 +180,7 @@
       background: #10b981;
       box-shadow: 0 0 10px #34d399;
     }
+
     .nav-compliance-pill {
       font-size: 11px;
       font-weight: 600;
@@ -167,6 +198,7 @@
       gap: 10px;
       padding-top: 4px;
     }
+
     .nav-tab-item {
       padding: 4px 14px;
       border-radius: 9999px;
@@ -175,6 +207,7 @@
       color: #94a3b8;
       border: 1px solid transparent;
     }
+
     .nav-tab-item.active {
       background: linear-gradient(135deg, rgba(249, 115, 22, 0.22) 0%, rgba(147, 90, 240, 0.18) 100%);
       color: #fed7aa;
@@ -186,19 +219,27 @@
     .hud-bracket {
       position: relative;
     }
+
     .hud-bracket::before {
       content: '';
       position: absolute;
-      top: 4px; left: 4px; width: 12px; height: 12px;
+      top: 4px;
+      left: 4px;
+      width: 12px;
+      height: 12px;
       border-top: 2px solid rgba(249, 115, 22, 0.7);
       border-left: 2px solid rgba(249, 115, 22, 0.7);
       pointer-events: none;
       z-index: 10;
     }
+
     .hud-bracket::after {
       content: '';
       position: absolute;
-      bottom: 4px; right: 4px; width: 12px; height: 12px;
+      bottom: 4px;
+      right: 4px;
+      width: 12px;
+      height: 12px;
       border-bottom: 2px solid rgba(249, 115, 22, 0.7);
       border-right: 2px solid rgba(249, 115, 22, 0.7);
       pointer-events: none;
@@ -210,17 +251,25 @@
       position: relative;
       padding-left: 16px;
     }
+
     .metric-pin-stem::before {
       content: '';
       position: absolute;
-      left: 2px; top: 2px; bottom: 2px; width: 2px;
+      left: 2px;
+      top: 2px;
+      bottom: 2px;
+      width: 2px;
       background: linear-gradient(to bottom, var(--pin-color, #935af0) 0%, rgba(147, 90, 240, 0.1) 100%);
       border-radius: 1px;
     }
+
     .metric-pin-stem::after {
       content: '';
       position: absolute;
-      left: -1px; top: -1px; width: 8px; height: 8px;
+      left: -1px;
+      top: -1px;
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
       background: var(--pin-color, #935af0);
       box-shadow: 0 0 10px var(--pin-color, #935af0);
@@ -236,10 +285,14 @@
       backdrop-filter: blur(16px);
       overflow: hidden;
     }
+
     .panel-card::before {
       content: '';
       position: absolute;
-      top: 0; left: 0; right: 0; height: 1px;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
       background: linear-gradient(90deg, transparent 0%, rgba(147, 90, 240, 0.45) 50%, transparent 100%);
       opacity: 0.8;
       pointer-events: none;
@@ -258,8 +311,10 @@
 
     /* SCENE 1: OVERVIEW GLOBE (0.0s – 4.0s) */
     #scene-1 {
-      opacity: 1; /* Frame 0 pre-bake */
+      opacity: 1;
+      /* Frame 0 pre-bake */
     }
+
     .s1-globe-container {
       position: absolute;
       top: 50%;
@@ -268,19 +323,21 @@
       width: 580px;
       height: 580px;
     }
+
     .globe-sphere {
       position: relative;
       width: 100%;
       height: 100%;
       border-radius: 50%;
       background: radial-gradient(circle at 35% 35%, #1e293b 0%, #0a0f1d 65%, #020408 100%);
-      box-shadow: 
+      box-shadow:
         inset 0 0 70px rgba(0, 210, 255, 0.32),
         inset -30px -30px 100px rgba(0, 0, 0, 0.95),
         0 0 100px rgba(147, 90, 240, 0.25),
         0 0 140px rgba(0, 210, 255, 0.18);
       overflow: hidden;
     }
+
     .globe-orbit-ring {
       position: absolute;
       top: 50%;
@@ -292,6 +349,7 @@
       border-radius: 50%;
       box-shadow: 0 0 30px rgba(56, 189, 248, 0.2);
     }
+
     .fire-pulse-dot {
       position: absolute;
       width: 10px;
@@ -300,6 +358,7 @@
       background: #f97316;
       box-shadow: 0 0 16px #f97316, 0 0 28px #ef4444;
     }
+
     .s1-hud-overlay {
       position: absolute;
       top: 30px;
@@ -313,6 +372,7 @@
       gap: 4px;
       backdrop-filter: blur(12px);
     }
+
     .s1-hud-telemetry {
       position: absolute;
       top: 30px;
@@ -324,6 +384,7 @@
       text-align: right;
       backdrop-filter: blur(12px);
     }
+
     .s1-center-text {
       position: absolute;
       bottom: 40px;
@@ -332,6 +393,7 @@
       text-align: center;
       width: 1500px;
     }
+
     .hero-h1 {
       font-size: 48px;
       font-weight: 800;
@@ -342,6 +404,7 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
+
     .hero-p {
       font-size: 20px;
       font-weight: 500;
@@ -361,11 +424,13 @@
       flex-direction: column;
       justify-content: space-between;
     }
+
     .s2-kpi-row {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 24px;
     }
+
     .s2-rail-box {
       position: relative;
       background: rgba(10, 15, 28, 0.7);
@@ -374,6 +439,7 @@
       padding: 36px 40px;
       margin: 20px 0;
     }
+
     .rail-line-track {
       position: absolute;
       top: 50%;
@@ -384,6 +450,7 @@
       transform: translateY(-50%);
       border-radius: 2px;
     }
+
     .rail-line-progress {
       position: absolute;
       top: 0;
@@ -394,18 +461,21 @@
       border-radius: 2px;
       box-shadow: 0 0 16px rgba(249, 115, 22, 0.7);
     }
+
     .milestones-flex {
       position: relative;
       display: flex;
       justify-content: space-between;
       z-index: 2;
     }
+
     .milestone-card {
       display: flex;
       flex-direction: column;
       align-items: center;
       width: 260px;
     }
+
     .milestone-pin {
       width: 22px;
       height: 22px;
@@ -415,8 +485,16 @@
       box-shadow: 0 0 16px #f59e0b;
       margin-bottom: 14px;
     }
-    .milestone-pin.viirs { border-color: #f97316; box-shadow: 0 0 16px #f97316; }
-    .milestone-pin.jpss { border-color: #935af0; box-shadow: 0 0 16px #935af0; }
+
+    .milestone-pin.viirs {
+      border-color: #f97316;
+      box-shadow: 0 0 16px #f97316;
+    }
+
+    .milestone-pin.jpss {
+      border-color: #935af0;
+      box-shadow: 0 0 16px #935af0;
+    }
 
     /* SCENE 3: SPATIAL COMPARISON (10.0s – 15.0s) */
     .s3-container {
@@ -429,6 +507,7 @@
       flex-direction: column;
       justify-content: space-between;
     }
+
     .s3-split-grid {
       display: grid;
       grid-template-columns: 1fr 140px 1fr;
@@ -436,19 +515,30 @@
       align-items: center;
       margin: 16px 0;
     }
+
     .resolution-card {
       padding: 28px;
       display: flex;
       flex-direction: column;
       gap: 16px;
     }
-    .resolution-card.modis { border-color: rgba(245, 158, 11, 0.4); box-shadow: 0 0 35px rgba(245, 158, 11, 0.12); }
-    .resolution-card.viirs { border-color: rgba(249, 115, 22, 0.4); box-shadow: 0 0 35px rgba(249, 115, 22, 0.12); }
+
+    .resolution-card.modis {
+      border-color: rgba(245, 158, 11, 0.4);
+      box-shadow: 0 0 35px rgba(245, 158, 11, 0.12);
+    }
+
+    .resolution-card.viirs {
+      border-color: rgba(249, 115, 22, 0.4);
+      box-shadow: 0 0 35px rgba(249, 115, 22, 0.12);
+    }
+
     .res-metric-big {
       font-size: 58px;
       font-weight: 800;
       line-height: 1;
     }
+
     .footprint-sim-box {
       width: 100%;
       height: 180px;
@@ -459,6 +549,7 @@
       align-items: center;
       justify-content: center;
     }
+
     .modis-sim-square {
       width: 140px;
       height: 140px;
@@ -470,6 +561,7 @@
       align-items: center;
       justify-content: center;
     }
+
     .viirs-sim-grid {
       width: 140px;
       height: 140px;
@@ -481,6 +573,7 @@
       border: 1px solid rgba(249, 115, 22, 0.3);
       border-radius: 6px;
     }
+
     .v-grid-cell {
       border: 1px solid rgba(249, 115, 22, 0.5);
       background: rgba(249, 115, 22, 0.15);
@@ -491,6 +584,7 @@
       font-size: 9px;
       color: #fed7aa;
     }
+
     .v-grid-cell.active-fire {
       background: rgba(239, 68, 68, 0.6);
       border-color: #ef4444;
@@ -509,6 +603,7 @@
       flex-direction: column;
       gap: 14px;
     }
+
     .map-workbench-frame {
       position: relative;
       flex: 1;
@@ -518,12 +613,14 @@
       overflow: hidden;
       box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
     }
+
     .map-bg-image {
       width: 100%;
       height: 100%;
       object-fit: cover;
       object-position: top center;
     }
+
     .map-controls-strip {
       position: absolute;
       top: 16px;
@@ -532,6 +629,7 @@
       gap: 8px;
       z-index: 10;
     }
+
     .map-pill-btn {
       padding: 6px 14px;
       border-radius: 9999px;
@@ -542,16 +640,19 @@
       color: #cbd5e1;
       backdrop-filter: blur(10px);
     }
+
     .map-pill-btn.active-amber {
       background: rgba(245, 158, 11, 0.2);
       color: #fbbf24;
       border-color: rgba(245, 158, 11, 0.5);
     }
+
     .map-pill-btn.active-ember {
       background: rgba(249, 115, 22, 0.2);
       color: #fb923c;
       border-color: rgba(249, 115, 22, 0.5);
     }
+
     .map-pill-btn.active-cyan {
       background: rgba(6, 182, 212, 0.2);
       color: #38bdf8;
@@ -575,6 +676,7 @@
       padding: 14px;
       z-index: 12;
     }
+
     .hud-reticle-dot {
       position: absolute;
       top: -8px;
@@ -586,6 +688,7 @@
       box-shadow: 0 0 15px #00d2ff;
       border: 2px solid #ffffff;
     }
+
     .live-telemetry-badge-dock {
       position: absolute;
       bottom: 20px;
@@ -612,41 +715,48 @@
       flex-direction: column;
       gap: 14px;
     }
+
     .s5-grid-split {
       display: grid;
       grid-template-columns: 1.8fr 1.2fr;
       gap: 24px;
       flex: 1;
     }
+
     .heatmap-card {
       padding: 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
     }
+
     .heatmap-matrix {
       display: flex;
       flex-direction: column;
       gap: 8px;
       margin: 14px 0;
     }
+
     .matrix-row {
       display: flex;
       align-items: center;
       gap: 12px;
     }
+
     .matrix-year {
       width: 50px;
       font-size: 14px;
       font-weight: 700;
       color: #cbd5e1;
     }
+
     .matrix-cells-12 {
       display: grid;
       grid-template-columns: repeat(12, 1fr);
       gap: 6px;
       flex: 1;
     }
+
     .cell-box {
       height: 40px;
       border-radius: 6px;
@@ -658,9 +768,28 @@
       color: rgba(255, 255, 255, 0.7);
       border: 1px solid rgba(255, 255, 255, 0.06);
     }
-    .cell-box.amber-tier { background: rgba(245, 158, 11, 0.35); border-color: rgba(245, 158, 11, 0.5); color: #fff; font-weight: bold; }
-    .cell-box.ember-tier { background: rgba(249, 115, 22, 0.75); border-color: rgba(249, 115, 22, 0.9); color: #fff; font-weight: bold; }
-    .cell-box.peak-tier { background: #ef4444; border-color: #ef4444; color: #fff; font-weight: bold; box-shadow: 0 0 14px rgba(239, 68, 68, 0.6); }
+
+    .cell-box.amber-tier {
+      background: rgba(245, 158, 11, 0.35);
+      border-color: rgba(245, 158, 11, 0.5);
+      color: #fff;
+      font-weight: bold;
+    }
+
+    .cell-box.ember-tier {
+      background: rgba(249, 115, 22, 0.75);
+      border-color: rgba(249, 115, 22, 0.9);
+      color: #fff;
+      font-weight: bold;
+    }
+
+    .cell-box.peak-tier {
+      background: #ef4444;
+      border-color: #ef4444;
+      color: #fff;
+      font-weight: bold;
+      box-shadow: 0 0 14px rgba(239, 68, 68, 0.6);
+    }
 
     .matrix-labels-12 {
       display: grid;
@@ -678,6 +807,7 @@
       flex-direction: column;
       justify-content: space-between;
     }
+
     .anom-score-badge-box {
       margin: 18px 0;
       padding: 22px;
@@ -686,6 +816,7 @@
       border-radius: 12px;
       text-align: center;
     }
+
     .anom-score-digits {
       font-size: 58px;
       font-weight: 800;
@@ -706,6 +837,7 @@
       gap: 18px;
       width: 1400px;
     }
+
     .cleo-grand-wordmark {
       font-size: 110px;
       font-weight: 900;
@@ -717,6 +849,7 @@
       line-height: 1;
       filter: drop-shadow(0 0 40px rgba(249, 115, 22, 0.45));
     }
+
     .cleo-closing-subtitle {
       font-size: 28px;
       font-weight: 700;
@@ -724,6 +857,7 @@
       text-transform: uppercase;
       color: #fb923c;
     }
+
     .s6-attribution-capsule {
       margin-top: 24px;
       background: rgba(15, 23, 42, 0.85);
@@ -737,6 +871,7 @@
     }
   </style>
 </head>
+
 <body>
 
   <!-- Entry Composition Root Container -->
@@ -757,7 +892,9 @@
             <div style="display: flex; align-items: center; gap: 10px;">
               <span class="cleo-brand-text font-mono">CLEO</span>
               <span class="cleo-sensor-badge font-mono">MODIS C6.1 + VIIRS C2 HARMONIZER</span>
-              <span class="font-mono" style="font-size: 11px; color: #64748b; background: rgba(0,0,0,0.5); padding: 2px 8px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.06);">0000-00-00 // 00:00:00 UTC</span>
+              <span class="font-mono"
+                style="font-size: 11px; color: #64748b; background: rgba(0,0,0,0.5); padding: 2px 8px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.06);">0000-00-00
+                // 00:00:00 UTC</span>
             </div>
           </div>
         </div>
@@ -801,8 +938,10 @@
 
       <!-- Tactical HUD Overlays (Image 2 style) -->
       <div class="s1-hud-overlay font-mono hud-bracket" data-layout-ignore="true">
-        <div style="font-size: 11px; font-weight: 700; color: #d8b4fe; letter-spacing: 0.1em;">3D ORBITAL THERMAL GLOBE</div>
-        <div style="font-size: 12px; color: #ffffff;">ACTIVE THERMAL PLUMES: <strong style="color: #38bdf8;">70</strong></div>
+        <div style="font-size: 11px; font-weight: 700; color: #d8b4fe; letter-spacing: 0.1em;">3D ORBITAL THERMAL GLOBE
+        </div>
+        <div style="font-size: 12px; color: #ffffff;">ACTIVE THERMAL PLUMES: <strong style="color: #38bdf8;">70</strong>
+        </div>
         <div style="font-size: 10px; color: #94a3b8;">AMBER: MODIS (1 KM) | EMBER: VIIRS (375 M)</div>
       </div>
 
@@ -824,33 +963,46 @@
       <div class="s2-container" id="s2-wrap-box">
         <div>
           <h2 class="hero-h1" style="font-size: 38px;" id="s2-headline">THE SATELLITE RECORD EXPANDS</h2>
-          <p class="hero-p" style="font-size: 17px; margin-top: 6px;">From morning and afternoon MODIS to high-resolution VIIRS constellations</p>
+          <p class="hero-p" style="font-size: 17px; margin-top: 6px;">From morning and afternoon MODIS to
+            high-resolution VIIRS constellations</p>
         </div>
 
         <!-- 3 KPI Cards styled with exact frontend metric drop-pins -->
         <div class="s2-kpi-row" data-layout-ignore="true">
           <div class="panel-card hud-bracket" style="padding: 18px 24px; --pin-color: #f59e0b;">
             <div class="metric-pin-stem">
-              <span class="font-mono" style="font-size: 12px; font-weight: 700; color: #fbbf24; text-transform: uppercase;">Observation Record</span>
+              <span class="font-mono"
+                style="font-size: 12px; font-weight: 700; color: #fbbf24; text-transform: uppercase;">Observation
+                Record</span>
             </div>
-            <div class="font-mono" style="font-size: 44px; font-weight: 800; color: #ffffff; margin-top: 8px;" id="cnt-years">26</div>
-            <div style="font-size: 12px; color: #94a3b8; margin-top: 4px;">Years of continuous orbital surveillance (2000–2026)</div>
+            <div class="font-mono" style="font-size: 44px; font-weight: 800; color: #ffffff; margin-top: 8px;"
+              id="cnt-years">26</div>
+            <div style="font-size: 12px; color: #94a3b8; margin-top: 4px;">Years of continuous orbital surveillance
+              (2000–2026)</div>
           </div>
 
           <div class="panel-card hud-bracket" style="padding: 18px 24px; --pin-color: #935af0;">
             <div class="metric-pin-stem">
-              <span class="font-mono" style="font-size: 12px; font-weight: 700; color: #c084fc; text-transform: uppercase;">Orbital Constellation</span>
+              <span class="font-mono"
+                style="font-size: 12px; font-weight: 700; color: #c084fc; text-transform: uppercase;">Orbital
+                Constellation</span>
             </div>
-            <div class="font-mono" style="font-size: 44px; font-weight: 800; color: #38bdf8; margin-top: 8px;" id="cnt-missions">5</div>
-            <div style="font-size: 12px; color: #94a3b8; margin-top: 4px;">Spacecraft platforms (Terra, Aqua, S-NPP, N20, N21)</div>
+            <div class="font-mono" style="font-size: 44px; font-weight: 800; color: #38bdf8; margin-top: 8px;"
+              id="cnt-missions">5</div>
+            <div style="font-size: 12px; color: #94a3b8; margin-top: 4px;">Spacecraft platforms (Terra, Aqua, S-NPP,
+              N20, N21)</div>
           </div>
 
           <div class="panel-card hud-bracket" style="padding: 18px 24px; --pin-color: #10b981;">
             <div class="metric-pin-stem">
-              <span class="font-mono" style="font-size: 12px; font-weight: 700; color: #6ee7b7; text-transform: uppercase;">NASA Data Provenance</span>
+              <span class="font-mono"
+                style="font-size: 12px; font-weight: 700; color: #6ee7b7; text-transform: uppercase;">NASA Data
+                Provenance</span>
             </div>
-            <div class="font-mono" style="font-size: 44px; font-weight: 800; color: #10b981; margin-top: 8px;">100%</div>
-            <div style="font-size: 12px; color: #94a3b8; margin-top: 4px;">Verified NASA FIRMS scientific collection archive</div>
+            <div class="font-mono" style="font-size: 44px; font-weight: 800; color: #10b981; margin-top: 8px;">100%
+            </div>
+            <div style="font-size: 12px; color: #94a3b8; margin-top: 4px;">Verified NASA FIRMS scientific collection
+              archive</div>
           </div>
         </div>
 
@@ -864,47 +1016,65 @@
             <div class="milestone-card" id="m-1">
               <div class="milestone-pin"></div>
               <div class="font-mono" style="font-size: 26px; font-weight: 800; color: #fff;">2000</div>
-              <div class="font-mono" style="font-size: 15px; font-weight: 700; color: #fbbf24; margin-top: 4px;">MODIS TERRA</div>
+              <div class="font-mono" style="font-size: 15px; font-weight: 700; color: #fbbf24; margin-top: 4px;">MODIS
+                TERRA</div>
               <div class="font-mono" style="font-size: 12px; color: #94a3b8; margin-top: 4px;">NOV 2000 — PRESENT</div>
-              <div class="font-mono" style="font-size: 11px; color: #cbd5e1; background: rgba(255,255,255,0.06); padding: 3px 8px; border-radius: 4px; margin-top: 6px;" data-layout-ignore="true">10:30 LT • 1,000 m</div>
+              <div class="font-mono"
+                style="font-size: 11px; color: #cbd5e1; background: rgba(255,255,255,0.06); padding: 3px 8px; border-radius: 4px; margin-top: 6px;"
+                data-layout-ignore="true">10:30 LT • 1,000 m</div>
             </div>
 
             <div class="milestone-card" id="m-2">
               <div class="milestone-pin"></div>
               <div class="font-mono" style="font-size: 26px; font-weight: 800; color: #fff;">2002</div>
-              <div class="font-mono" style="font-size: 15px; font-weight: 700; color: #fbbf24; margin-top: 4px;">MODIS AQUA</div>
+              <div class="font-mono" style="font-size: 15px; font-weight: 700; color: #fbbf24; margin-top: 4px;">MODIS
+                AQUA</div>
               <div class="font-mono" style="font-size: 12px; color: #94a3b8; margin-top: 4px;">JUL 2002 — PRESENT</div>
-              <div class="font-mono" style="font-size: 11px; color: #cbd5e1; background: rgba(255,255,255,0.06); padding: 3px 8px; border-radius: 4px; margin-top: 6px;" data-layout-ignore="true">13:30 LT • 1,000 m</div>
+              <div class="font-mono"
+                style="font-size: 11px; color: #cbd5e1; background: rgba(255,255,255,0.06); padding: 3px 8px; border-radius: 4px; margin-top: 6px;"
+                data-layout-ignore="true">13:30 LT • 1,000 m</div>
             </div>
 
             <div class="milestone-card" id="m-3">
               <div class="milestone-pin viirs"></div>
               <div class="font-mono" style="font-size: 26px; font-weight: 800; color: #fff;">2012</div>
-              <div class="font-mono" style="font-size: 15px; font-weight: 700; color: #fb923c; margin-top: 4px;">VIIRS S-NPP</div>
+              <div class="font-mono" style="font-size: 15px; font-weight: 700; color: #fb923c; margin-top: 4px;">VIIRS
+                S-NPP</div>
               <div class="font-mono" style="font-size: 12px; color: #94a3b8; margin-top: 4px;">JAN 2012 — NOV 2026</div>
-              <div class="font-mono" style="font-size: 11px; color: #cbd5e1; background: rgba(255,255,255,0.06); padding: 3px 8px; border-radius: 4px; margin-top: 6px;" data-layout-ignore="true">13:30 LT • 375 m</div>
+              <div class="font-mono"
+                style="font-size: 11px; color: #cbd5e1; background: rgba(255,255,255,0.06); padding: 3px 8px; border-radius: 4px; margin-top: 6px;"
+                data-layout-ignore="true">13:30 LT • 375 m</div>
             </div>
 
             <div class="milestone-card" id="m-4">
               <div class="milestone-pin jpss"></div>
               <div class="font-mono" style="font-size: 26px; font-weight: 800; color: #fff;">2018</div>
-              <div class="font-mono" style="font-size: 15px; font-weight: 700; color: #c084fc; margin-top: 4px;">VIIRS NOAA-20</div>
+              <div class="font-mono" style="font-size: 15px; font-weight: 700; color: #c084fc; margin-top: 4px;">VIIRS
+                NOAA-20</div>
               <div class="font-mono" style="font-size: 12px; color: #94a3b8; margin-top: 4px;">APR 2018 — PRESENT</div>
-              <div class="font-mono" style="font-size: 11px; color: #cbd5e1; background: rgba(255,255,255,0.06); padding: 3px 8px; border-radius: 4px; margin-top: 6px;" data-layout-ignore="true">JPSS-1 • 375 m</div>
+              <div class="font-mono"
+                style="font-size: 11px; color: #cbd5e1; background: rgba(255,255,255,0.06); padding: 3px 8px; border-radius: 4px; margin-top: 6px;"
+                data-layout-ignore="true">JPSS-1 • 375 m</div>
             </div>
 
             <div class="milestone-card" id="m-5">
               <div class="milestone-pin jpss"></div>
               <div class="font-mono" style="font-size: 26px; font-weight: 800; color: #fff;">2024</div>
-              <div class="font-mono" style="font-size: 15px; font-weight: 700; color: #c084fc; margin-top: 4px;">VIIRS NOAA-21</div>
+              <div class="font-mono" style="font-size: 15px; font-weight: 700; color: #c084fc; margin-top: 4px;">VIIRS
+                NOAA-21</div>
               <div class="font-mono" style="font-size: 12px; color: #94a3b8; margin-top: 4px;">JAN 2024 — PRESENT</div>
-              <div class="font-mono" style="font-size: 11px; color: #cbd5e1; background: rgba(255,255,255,0.06); padding: 3px 8px; border-radius: 4px; margin-top: 6px;" data-layout-ignore="true">JPSS-2 • Operational</div>
+              <div class="font-mono"
+                style="font-size: 11px; color: #cbd5e1; background: rgba(255,255,255,0.06); padding: 3px 8px; border-radius: 4px; margin-top: 6px;"
+                data-layout-ignore="true">JPSS-2 • Operational</div>
             </div>
           </div>
         </div>
 
-        <div class="panel-card" style="padding: 16px 28px; display: flex; justify-content: space-between; align-items: center;" data-layout-ignore="true">
-          <span style="font-size: 15px; font-weight: 600; color: #e2e8f0;">DECIMAL MILESTONE: OVER A QUARTER-CENTURY OF SYNOPTIC OBSERVATIONS</span>
+        <div class="panel-card"
+          style="padding: 16px 28px; display: flex; justify-content: space-between; align-items: center;"
+          data-layout-ignore="true">
+          <span style="font-size: 15px; font-weight: 600; color: #e2e8f0;">DECIMAL MILESTONE: OVER A QUARTER-CENTURY OF
+            SYNOPTIC OBSERVATIONS</span>
           <span class="font-mono" style="font-size: 12px; color: #94a3b8;">PROVENANCE: NASA FIRMS ARCHIVE</span>
         </div>
       </div>
@@ -917,14 +1087,17 @@
       <div class="s3-container" id="s3-wrap-box">
         <div style="text-align: center;">
           <h2 class="hero-h1" style="font-size: 38px;" id="s3-title">WHY SENSORS CANNOT SIMPLY BE MERGED</h2>
-          <p class="hero-p" style="font-size: 17px; margin-top: 6px;">Different ground pixel footprints detect fundamentally distinct thermal physics</p>
+          <p class="hero-p" style="font-size: 17px; margin-top: 6px;">Different ground pixel footprints detect
+            fundamentally distinct thermal physics</p>
         </div>
 
         <div class="s3-split-grid">
           <!-- MODIS 1km Card -->
           <div class="panel-card resolution-card modis hud-bracket" id="s3-modis">
             <div style="display: flex; justify-content: space-between; align-items: center;">
-              <span class="font-mono" style="font-size: 13px; font-weight: 700; color: #fbbf24; background: rgba(245,158,11,0.15); padding: 5px 12px; border-radius: 6px; border: 1px solid rgba(245,158,11,0.4);">MODIS (TERRA / AQUA)</span>
+              <span class="font-mono"
+                style="font-size: 13px; font-weight: 700; color: #fbbf24; background: rgba(245,158,11,0.15); padding: 5px 12px; border-radius: 6px; border: 1px solid rgba(245,158,11,0.4);">MODIS
+                (TERRA / AQUA)</span>
               <span class="font-mono" style="font-size: 12px; color: #94a3b8;">1 KM NOMINAL</span>
             </div>
             <div class="res-metric-big font-mono" style="color: #fbbf24;">1,000 m</div>
@@ -942,14 +1115,19 @@
 
           <!-- Divider Ratio -->
           <div style="display: flex; flex-direction: column; align-items: center; gap: 12px;">
-            <div style="width: 54px; height: 54px; border-radius: 50%; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; color: #cbd5e1;">VS</div>
-            <div class="font-mono" style="font-size: 20px; font-weight: 800; color: #38bdf8; text-align: center;">7.1×<br><span style="font-size: 12px; color: #94a3b8; font-weight: normal;">FINER AREA</span></div>
+            <div
+              style="width: 54px; height: 54px; border-radius: 50%; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; color: #cbd5e1;">
+              VS</div>
+            <div class="font-mono" style="font-size: 20px; font-weight: 800; color: #38bdf8; text-align: center;">
+              7.1×<br><span style="font-size: 12px; color: #94a3b8; font-weight: normal;">FINER AREA</span></div>
           </div>
 
           <!-- VIIRS 375m Card -->
           <div class="panel-card resolution-card viirs hud-bracket" id="s3-viirs">
             <div style="display: flex; justify-content: space-between; align-items: center;">
-              <span class="font-mono" style="font-size: 13px; font-weight: 700; color: #fb923c; background: rgba(249,115,22,0.15); padding: 5px 12px; border-radius: 6px; border: 1px solid rgba(249,115,22,0.4);">VIIRS (S-NPP / N20 / N21)</span>
+              <span class="font-mono"
+                style="font-size: 13px; font-weight: 700; color: #fb923c; background: rgba(249,115,22,0.15); padding: 5px 12px; border-radius: 6px; border: 1px solid rgba(249,115,22,0.4);">VIIRS
+                (S-NPP / N20 / N21)</span>
               <span class="font-mono" style="font-size: 12px; color: #94a3b8;">375 M NOMINAL</span>
             </div>
             <div class="res-metric-big font-mono" style="color: #fb923c;">375 m</div>
@@ -973,8 +1151,11 @@
           </div>
         </div>
 
-        <div class="panel-card" style="background: rgba(239,68,68,0.12); border-color: rgba(239,68,68,0.35); padding: 16px 28px; display: flex; justify-content: space-between; align-items: center;" data-layout-ignore="true">
-          <span style="font-size: 15px; font-weight: 600; color: #fca5a5;">⚠️ SCIENTIFIC WARNING: Naive concatenation produces an artificial 6.3× – 7.7× count spike after 2012.</span>
+        <div class="panel-card"
+          style="background: rgba(239,68,68,0.12); border-color: rgba(239,68,68,0.35); padding: 16px 28px; display: flex; justify-content: space-between; align-items: center;"
+          data-layout-ignore="true">
+          <span style="font-size: 15px; font-weight: 600; color: #fca5a5;">⚠️ SCIENTIFIC WARNING: Naive concatenation
+            produces an artificial 6.3× – 7.7× count spike after 2012.</span>
           <span class="font-mono" style="font-size: 12px; color: #cbd5e1;">MAJUMDAR (2025) SCIENTIFIC REPORTS</span>
         </div>
       </div>
@@ -992,7 +1173,8 @@
             </div>
             <div>
               <h2 class="hero-h1" style="font-size: 32px;" id="s4-brand">MEET CLEO // SENSOR-AWARE INTELLIGENCE</h2>
-              <p class="hero-p" style="font-size: 15px; margin-top: 4px;">Unified active-fire intelligence across multi-decade observation streams</p>
+              <p class="hero-p" style="font-size: 15px; margin-top: 4px;">Unified active-fire intelligence across
+                multi-decade observation streams</p>
             </div>
           </div>
           <div class="font-mono" style="text-align: right; font-size: 12px; color: #94a3b8;" data-layout-ignore="true">
@@ -1016,10 +1198,15 @@
           <div class="polygon-active-hud font-mono" id="s4-aoi" data-layout-ignore="true">
             <div class="hud-reticle-dot"></div>
             <div style="display: flex; justify-content: space-between; align-items: center;">
-              <span style="font-size: 11px; font-weight: 700; color: #00d2ff; background: rgba(2,6,23,0.9); padding: 4px 10px; border-radius: 4px; border: 1px solid rgba(0,210,255,0.4);">CUSTOM AOI // RAY-CASTING</span>
-              <span style="font-size: 11px; color: #6ee7b7; background: rgba(6,78,59,0.7); padding: 3px 8px; border-radius: 4px;">STATUS: LOCKED</span>
+              <span
+                style="font-size: 11px; font-weight: 700; color: #00d2ff; background: rgba(2,6,23,0.9); padding: 4px 10px; border-radius: 4px; border: 1px solid rgba(0,210,255,0.4);">CUSTOM
+                AOI // RAY-CASTING</span>
+              <span
+                style="font-size: 11px; color: #6ee7b7; background: rgba(6,78,59,0.7); padding: 3px 8px; border-radius: 4px;">STATUS:
+                LOCKED</span>
             </div>
-            <div style="font-size: 11px; color: #cbd5e1; background: rgba(2,6,23,0.9); padding: 4px 10px; border-radius: 4px; align-self: flex-start;">
+            <div
+              style="font-size: 11px; color: #cbd5e1; background: rgba(2,6,23,0.9); padding: 4px 10px; border-radius: 4px; align-self: flex-start;">
               VERTICES: 5 // CENTROID: -8.84° S, -53.64° W
             </div>
           </div>
@@ -1027,20 +1214,29 @@
           <!-- Live Real-Time Telemetry Dock -->
           <div class="live-telemetry-badge-dock" data-layout-ignore="true">
             <div style="display: flex; flex-direction: column;">
-              <span class="font-mono" style="font-size: 26px; font-weight: 800; color: #fbbf24;" id="s4-cnt-modis">28</span>
-              <span class="font-mono" style="font-size: 11px; font-weight: 600; color: #94a3b8; text-transform: uppercase; margin-top: 2px;">MODIS 1km</span>
+              <span class="font-mono" style="font-size: 26px; font-weight: 800; color: #fbbf24;"
+                id="s4-cnt-modis">28</span>
+              <span class="font-mono"
+                style="font-size: 11px; font-weight: 600; color: #94a3b8; text-transform: uppercase; margin-top: 2px;">MODIS
+                1km</span>
             </div>
             <div style="display: flex; flex-direction: column;">
-              <span class="font-mono" style="font-size: 26px; font-weight: 800; color: #fb923c;" id="s4-cnt-viirs">42</span>
-              <span class="font-mono" style="font-size: 11px; font-weight: 600; color: #94a3b8; text-transform: uppercase; margin-top: 2px;">VIIRS 375m</span>
+              <span class="font-mono" style="font-size: 26px; font-weight: 800; color: #fb923c;"
+                id="s4-cnt-viirs">42</span>
+              <span class="font-mono"
+                style="font-size: 11px; font-weight: 600; color: #94a3b8; text-transform: uppercase; margin-top: 2px;">VIIRS
+                375m</span>
             </div>
             <div style="display: flex; flex-direction: column;">
               <span class="font-mono" style="font-size: 26px; font-weight: 800; color: #38bdf8;">70</span>
-              <span class="font-mono" style="font-size: 11px; font-weight: 600; color: #94a3b8; text-transform: uppercase; margin-top: 2px;">Harmonized</span>
+              <span class="font-mono"
+                style="font-size: 11px; font-weight: 600; color: #94a3b8; text-transform: uppercase; margin-top: 2px;">Harmonized</span>
             </div>
             <div style="display: flex; flex-direction: column;">
               <span class="font-mono" style="font-size: 26px; font-weight: 800; color: #10b981;">100%</span>
-              <span class="font-mono" style="font-size: 11px; font-weight: 600; color: #94a3b8; text-transform: uppercase; margin-top: 2px;">Authentic QC</span>
+              <span class="font-mono"
+                style="font-size: 11px; font-weight: 600; color: #94a3b8; text-transform: uppercase; margin-top: 2px;">Authentic
+                QC</span>
             </div>
           </div>
         </div>
@@ -1055,7 +1251,8 @@
         <div style="display: flex; justify-content: space-between; align-items: center;">
           <div>
             <h2 class="hero-h1" style="font-size: 32px;" id="s5-title">THE BURNING-ACTIVITY CALENDAR</h2>
-            <p class="hero-p" style="font-size: 15px; margin-top: 4px;">Discover seasonal regimes, compare decades, and detect statistical anomalies</p>
+            <p class="hero-p" style="font-size: 15px; margin-top: 4px;">Discover seasonal regimes, compare decades, and
+              detect statistical anomalies</p>
           </div>
           <div class="font-mono" style="text-align: right; font-size: 12px; color: #94a3b8;" data-layout-ignore="true">
             ACTIVE MODULE: 03 &amp; 06 // HISTORICAL REGIME<br>
@@ -1066,47 +1263,76 @@
         <div class="s5-grid-split">
           <!-- Calendar Heatmap Card -->
           <div class="panel-card heatmap-card hud-bracket" data-layout-ignore="true">
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 10px;">
-              <span style="font-size: 16px; font-weight: 700; color: #ffffff;">Multi-Decade Active Cell-Days Matrix (0.25° GFED4 Grid)</span>
-              <span class="font-mono" style="background: rgba(249,115,22,0.2); color: #fb923c; border: 1px solid rgba(249,115,22,0.4); padding: 3px 10px; border-radius: 6px; font-size: 11px; font-weight: 700;">HARMONIZED</span>
+            <div
+              style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 10px;">
+              <span style="font-size: 16px; font-weight: 700; color: #ffffff;">Multi-Decade Active Cell-Days Matrix
+                (0.25° GFED4 Grid)</span>
+              <span class="font-mono"
+                style="background: rgba(249,115,22,0.2); color: #fb923c; border: 1px solid rgba(249,115,22,0.4); padding: 3px 10px; border-radius: 6px; font-size: 11px; font-weight: 700;">HARMONIZED</span>
             </div>
 
             <div class="heatmap-matrix font-mono">
               <div class="matrix-row">
                 <span class="matrix-year">2024</span>
                 <div class="matrix-cells-12">
-                  <div class="cell-box">12</div><div class="cell-box">18</div><div class="cell-box">24</div>
-                  <div class="cell-box">38</div><div class="cell-box amber-tier">62</div><div class="cell-box ember-tier">140</div>
-                  <div class="cell-box ember-tier">280</div><div class="cell-box peak-tier" style="transform: scale(1.08); border-color: #f97316;">512</div><div class="cell-box ember-tier">340</div>
-                  <div class="cell-box amber-tier">120</div><div class="cell-box">45</div><div class="cell-box">16</div>
+                  <div class="cell-box">12</div>
+                  <div class="cell-box">18</div>
+                  <div class="cell-box">24</div>
+                  <div class="cell-box">38</div>
+                  <div class="cell-box amber-tier">62</div>
+                  <div class="cell-box ember-tier">140</div>
+                  <div class="cell-box ember-tier">280</div>
+                  <div class="cell-box peak-tier" style="transform: scale(1.08); border-color: #f97316;">512</div>
+                  <div class="cell-box ember-tier">340</div>
+                  <div class="cell-box amber-tier">120</div>
+                  <div class="cell-box">45</div>
+                  <div class="cell-box">16</div>
                 </div>
               </div>
               <div class="matrix-row">
                 <span class="matrix-year">2023</span>
                 <div class="matrix-cells-12">
-                  <div class="cell-box">14</div><div class="cell-box">16</div><div class="cell-box">20</div>
-                  <div class="cell-box">32</div><div class="cell-box amber-tier">54</div><div class="cell-box ember-tier">115</div>
-                  <div class="cell-box ember-tier">190</div><div class="cell-box ember-tier">360</div><div class="cell-box ember-tier">295</div>
-                  <div class="cell-box amber-tier">95</div><div class="cell-box">38</div><div class="cell-box">12</div>
+                  <div class="cell-box">14</div>
+                  <div class="cell-box">16</div>
+                  <div class="cell-box">20</div>
+                  <div class="cell-box">32</div>
+                  <div class="cell-box amber-tier">54</div>
+                  <div class="cell-box ember-tier">115</div>
+                  <div class="cell-box ember-tier">190</div>
+                  <div class="cell-box ember-tier">360</div>
+                  <div class="cell-box ember-tier">295</div>
+                  <div class="cell-box amber-tier">95</div>
+                  <div class="cell-box">38</div>
+                  <div class="cell-box">12</div>
                 </div>
               </div>
               <div class="matrix-row">
                 <span class="matrix-year">2022</span>
                 <div class="matrix-cells-12">
-                  <div class="cell-box">10</div><div class="cell-box">12</div><div class="cell-box">18</div>
-                  <div class="cell-box">28</div><div class="cell-box">48</div><div class="cell-box amber-tier">98</div>
-                  <div class="cell-box ember-tier">165</div><div class="cell-box ember-tier">310</div><div class="cell-box ember-tier">240</div>
-                  <div class="cell-box amber-tier">82</div><div class="cell-box">26</div><div class="cell-box">11</div>
+                  <div class="cell-box">10</div>
+                  <div class="cell-box">12</div>
+                  <div class="cell-box">18</div>
+                  <div class="cell-box">28</div>
+                  <div class="cell-box">48</div>
+                  <div class="cell-box amber-tier">98</div>
+                  <div class="cell-box ember-tier">165</div>
+                  <div class="cell-box ember-tier">310</div>
+                  <div class="cell-box ember-tier">240</div>
+                  <div class="cell-box amber-tier">82</div>
+                  <div class="cell-box">26</div>
+                  <div class="cell-box">11</div>
                 </div>
               </div>
             </div>
 
             <div class="matrix-labels-12 font-mono">
               <span>JAN</span><span>FEB</span><span>MAR</span><span>APR</span><span>MAY</span><span>JUN</span>
-              <span>JUL</span><span style="color: #f97316; font-weight: bold;">AUG</span><span>SEP</span><span>OCT</span><span>NOV</span><span>DEC</span>
+              <span>JUL</span><span
+                style="color: #f97316; font-weight: bold;">AUG</span><span>SEP</span><span>OCT</span><span>NOV</span><span>DEC</span>
             </div>
 
-            <div style="font-size: 12px; color: var(--text-sub); border-top: 1px solid rgba(255,255,255,0.08); padding-top: 10px;">
+            <div
+              style="font-size: 12px; color: var(--text-sub); border-top: 1px solid rgba(255,255,255,0.08); padding-top: 10px;">
               Harmonized Active Cell-Days neutralize sensor-resolution disparity across 2000–2026.
             </div>
           </div>
@@ -1115,16 +1341,23 @@
           <div class="panel-card anomaly-card hud-bracket">
             <div style="border-bottom: 1px solid var(--border); padding-bottom: 10px;">
               <div style="font-size: 16px; font-weight: 700; color: #ffffff;">Robust Anomaly Intelligence</div>
-              <div class="font-mono" style="font-size: 11px; color: #94a3b8; margin-top: 4px;" data-layout-ignore="true">AMAZON BASIN // AUGUST 2024 REGIME</div>
+              <div class="font-mono" style="font-size: 11px; color: #94a3b8; margin-top: 4px;"
+                data-layout-ignore="true">AMAZON BASIN // AUGUST 2024 REGIME</div>
             </div>
 
             <div class="anom-score-badge-box">
               <div class="anom-score-digits font-mono" id="anom-score">+2.15</div>
-              <div class="font-mono" style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #cbd5e1; margin-top: 6px;" data-layout-ignore="true">ROBUST Z-SCORE (Zrob)</div>
-              <div class="font-mono" style="display: inline-block; margin-top: 8px; background: rgba(239,68,68,0.25); border: 1px solid rgba(239,68,68,0.5); color: #fca5a5; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 9999px;" data-layout-ignore="true">UNUSUALLY ELEVATED ACTIVITY</div>
+              <div class="font-mono"
+                style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #cbd5e1; margin-top: 6px;"
+                data-layout-ignore="true">ROBUST Z-SCORE (Zrob)</div>
+              <div class="font-mono"
+                style="display: inline-block; margin-top: 8px; background: rgba(239,68,68,0.25); border: 1px solid rgba(239,68,68,0.5); color: #fca5a5; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 9999px;"
+                data-layout-ignore="true">UNUSUALLY ELEVATED ACTIVITY</div>
             </div>
 
-            <div class="font-mono" style="font-size: 11px; color: var(--text-sub); background: rgba(255,255,255,0.03); padding: 12px; border-radius: 8px; line-height: 1.4;" data-layout-ignore="true">
+            <div class="font-mono"
+              style="font-size: 11px; color: var(--text-sub); background: rgba(255,255,255,0.03); padding: 12px; border-radius: 8px; line-height: 1.4;"
+              data-layout-ignore="true">
               MAD = median(|Xi - M|)<br>
               Zrob = 0.6745 × (X - M) / MAD<br>
               <span style="color: #38bdf8;">Robust against heavy-tailed agricultural spikes</span>
@@ -1161,15 +1394,24 @@
     <!-- ===================================================================== -->
     <!-- AUDIO ELEMENTS (Hyperframes Contract)                                 -->
     <!-- ===================================================================== -->
-    <audio id="bg-music" data-start="0.0" data-duration="28.0" data-track-index="10" data-volume="0.25" src="assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3"></audio>
-    <audio id="vo" data-start="0.8" data-duration="24.26" data-track-index="3" data-volume="1.0" src="assets/voiceover.wav"></audio>
-    <audio id="sfx-bell" data-start="0.0" data-duration="1.48" data-track-index="11" data-volume="0.75" src="assets/sfx/impact/impactBell_heavy_000.ogg"></audio>
-    <audio id="sfx-switch1" data-start="4.5" data-duration="0.12" data-track-index="12" data-volume="0.65" src="assets/sfx/interface/switch_001.ogg"></audio>
-    <audio id="sfx-switch2" data-start="7.2" data-duration="0.12" data-track-index="13" data-volume="0.65" src="assets/sfx/interface/switch_001.ogg"></audio>
-    <audio id="sfx-drop" data-start="10.2" data-duration="0.11" data-track-index="14" data-volume="0.60" src="assets/sfx/interface/drop_001.ogg"></audio>
-    <audio id="sfx-click" data-start="15.0" data-duration="0.06" data-track-index="15" data-volume="0.65" src="assets/sfx/ui/mouseclick1.ogg"></audio>
-    <audio id="sfx-cal" data-start="20.0" data-duration="0.11" data-track-index="16" data-volume="0.60" src="assets/sfx/interface/drop_001.ogg"></audio>
-    <audio id="sfx-close" data-start="25.0" data-duration="0.12" data-track-index="17" data-volume="0.75" src="assets/sfx/impact/impactSoft_medium_000.ogg"></audio>
+    <audio id="bg-music" data-start="0.0" data-duration="28.0" data-track-index="10" data-volume="0.25"
+      src="assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3"></audio>
+    <audio id="vo" data-start="0.8" data-duration="24.26" data-track-index="3" data-volume="1.0"
+      src="assets/voiceover.wav"></audio>
+    <audio id="sfx-bell" data-start="0.0" data-duration="1.48" data-track-index="11" data-volume="0.75"
+      src="assets/sfx/impact/impactBell_heavy_000.ogg"></audio>
+    <audio id="sfx-switch1" data-start="4.5" data-duration="0.12" data-track-index="12" data-volume="0.65"
+      src="assets/sfx/interface/switch_001.ogg"></audio>
+    <audio id="sfx-switch2" data-start="7.2" data-duration="0.12" data-track-index="13" data-volume="0.65"
+      src="assets/sfx/interface/switch_001.ogg"></audio>
+    <audio id="sfx-drop" data-start="10.2" data-duration="0.11" data-track-index="14" data-volume="0.60"
+      src="assets/sfx/interface/drop_001.ogg"></audio>
+    <audio id="sfx-click" data-start="15.0" data-duration="0.06" data-track-index="15" data-volume="0.65"
+      src="assets/sfx/ui/mouseclick1.ogg"></audio>
+    <audio id="sfx-cal" data-start="20.0" data-duration="0.11" data-track-index="16" data-volume="0.60"
+      src="assets/sfx/interface/drop_001.ogg"></audio>
+    <audio id="sfx-close" data-start="25.0" data-duration="0.12" data-track-index="17" data-volume="0.75"
+      src="assets/sfx/impact/impactSoft_medium_000.ogg"></audio>
   </div>
 
   <!-- ===================================================================== -->
@@ -1269,4 +1511,5 @@
     tl.seek(0);
   </script>
 </body>
+
 </html>

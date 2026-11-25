@@ -1,7 +1,21 @@
 # Environment files (secrets & API keys)
 .env
-.env.local
+.env.*
 *.env
+*.env.local
+
+# Credentials & Private Keys
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+secrets/
+credentials/
+*credentials*.json
+*secret*.json
+serviceAccountKey.json
 
 # Node & package dependencies
 node_modules/
