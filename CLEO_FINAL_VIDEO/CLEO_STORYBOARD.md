@@ -61,7 +61,7 @@ timeline
     - `0.5s`: `"EARTH HAS BEEN BURNING."` (Smooth blur-to-focus reveal)
     - `2.2s`: `"SATELLITES HAVE BEEN WATCHING."` (Subtle upward drift)
 * **On-Screen Telemetry**:
-  - Top Badge: `AI-GENERATED VISUALS` (Space Apps Super Intelligence compliance).
+  - Top Badge: `AI-GENERATED VISUALS` (AI transparency compliance).
   - Bottom Telemetry: `GLOBAL THERMAL ANOMALY INVENTORY // 2000–2026`.
 * **Audio & Music**:
   - `0.00s`: Deep cinematic bell impact (`impactBell_heavy_000.ogg`).
@@ -170,7 +170,7 @@ timeline
   - Subtitle: `"UNDERSTANDING EARTH'S BURNING PATTERNS."`
   - Canonical Data Attribution:
     - `DATA: NASA FIRMS | MODIS C6.1 | VIIRS C2 | NOAA JPSS`
-  - Top Badge: `AI-GENERATED VISUALS` (Space Apps Super Intelligence compliant).
+  - Top Badge: `AI-GENERATED VISUALS` (AI transparency compliance).
 * **Audio & Music**:
   - Warm low-frequency bass impact (`impactSoft_medium_000.ogg`).
   - Natural musical tail fades out smoothly at `28.00s`.
@@ -179,4 +179,4 @@ timeline
 
 ---
 
-*Authored for the 2026 NASA Space Apps Challenge • CLEO Documentation Suite*
+*Authored for the CLEO Documentation Suite*

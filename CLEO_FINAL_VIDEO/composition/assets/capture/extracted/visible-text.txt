@@ -443,7 +443,7 @@
 [a] VIIRS C2 User's Guide
 [a] Suomi-NPP Nov 2, 2026 Notice
 [div] Notification
-[div] — Unified Earth Fire Intelligence & Historical Burning Activity Platform | 2026 NASA Space Apps Challenge ("Harmonization of MODIS and VIIRS Hot Spots")
+[div] — Unified Earth Fire Intelligence & Historical Burning Activity Platform | Harmonization of MODIS and VIIRS Hot Spots
 [a] NASA FIRMS Portal
 [a] NASA Earthdata FIRMS
 [a] FIRMS API Docs

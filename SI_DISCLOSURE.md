@@ -1,7 +1,7 @@
 # Super Intelligence (SI) & AI Tool Disclosure (`SI_DISCLOSURE.md`)
-## 2026 NASA Space Apps Challenge Compliance Statement
+## Hackathon AI & Transparency Compliance Statement
 
-In full compliance with the [2026 NASA Space Apps Challenge](https://www.earthdata.nasa.gov/data/tools/firms) rules regarding transparency and Super Intelligence (SI) / generative AI usage, this document discloses how AI assistance was used during the architecture, engineering, testing, and documentation of **CLEO**.
+In full compliance with hackathon rules regarding transparency and AI / generative tool usage, this document discloses how AI assistance was used during the architecture, engineering, testing, and documentation of **CLEO**.
 
 ### 1. Summary of AI-Assisted Components
 | Component Category | Role of AI Assistance | Verification & Scientific Grounding Method |

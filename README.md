@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![NASA Space Apps Challenge 2026](https://img.shields.io/badge/NASA%20Space%20Apps-2026%20Challenge%20Submission-0B3D91?style=for-the-badge&logo=nasa&logoColor=white)
+![Hackathon Submission](https://img.shields.io/badge/Hackathon-Submission-0B3D91?style=for-the-badge)
 ![Challenge Track](https://img.shields.io/badge/Track-Harmonization%20of%20MODIS%20%26%20VIIRS-orange?style=for-the-badge)
 ![Automated Tests](https://img.shields.io/badge/QA%20Tests-15%2F15%20Passing%20(100%25)-10B981?style=for-the-badge&logo=pytest&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/Dependencies-Zero%20External%20(Pure%20Node%20%2B%20Python)-blue?style=for-the-badge)
@@ -238,7 +238,7 @@ Follow this **30-second sequence** to evaluate CLEO's core innovations:
 
 * 📐 [Detailed Scientific Methodology (`METHODOLOGY.md`)](file:///c:/Users/nihal/OneDrive/Desktop/CLEO/METHODOLOGY.md) — Equations, spherical area integrals, MAD derivations, and sensor physics.
 * 🌐 [External Resources & Data Provenance (`DATA_SOURCES.md`)](file:///c:/Users/nihal/OneDrive/Desktop/CLEO/DATA_SOURCES.md) — NASA DOIs, API endpoints, academic citations, and HDX mirror feeds.
-* 📝 [Official Space Apps Submission Package (`EVENT_SUBMISSION.md`)](file:///c:/Users/nihal/OneDrive/Desktop/CLEO/EVENT_SUBMISSION.md) — 164-word summary, slide outline, and presentation script.
+* 📝 [Official Hackathon Submission Package (`EVENT_SUBMISSION.md`)](file:///c:/Users/nihal/OneDrive/Desktop/CLEO/EVENT_SUBMISSION.md) — 164-word summary, slide outline, and presentation script.
 * 🤖 [Super Intelligence & AI Disclosure (`SI_DISCLOSURE.md`)](file:///c:/Users/nihal/OneDrive/Desktop/CLEO/SI_DISCLOSURE.md) — Full compliance and anti-fabrication statement.
 
 ---
@@ -253,5 +253,5 @@ We acknowledge the use of data from NASA's [Fire Information for Resource Manage
 ---
 
 <div align="center">
-  <sub>Engineered for the 2026 NASA Space Apps Challenge • Released under the MIT License</sub>
+  <sub>Engineered for Earth Observation & Fire Intelligence • Released under the MIT License</sub>
 </div>

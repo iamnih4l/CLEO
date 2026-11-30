@@ -1,7 +1,7 @@
 # CLEO Scientific Fact-Check & Traceability Sheet (`CLEO_FACT_CHECK.md`)
 
 **Project:** CLEO — Unified Earth Fire Intelligence Platform  
-**Event:** NASA Space Apps Challenge 2026  
+**Event:** Hackathon Submission  
 **Document Status:** Verified against NASA FIRMS, NASA Earthdata, NOAA JPSS, and peer-reviewed literature.
 
 Every number, date, sensor specification, and statistical indicator shown in the demonstration video `CLEO_FINAL_DEMO.mp4` is documented below with its canonical scientific source.
@@ -53,13 +53,13 @@ Every number, date, sensor specification, and statistical indicator shown in the
 | Resource | Version / Attribution | License / Usage |
 | :--- | :--- | :--- |
 | **Application UI Footage** | Direct high-resolution rendering from `public/cleo_platform.html` | MIT License (CLEO Project Source) |
-| **Basemap Canvas** | Esri World Dark Gray Base (`World_Dark_Gray_Base`) | Esri ArcGIS Online Terms of Use (Academic / Space Apps demo) |
+| **Basemap Canvas** | Esri World Dark Gray Base (`World_Dark_Gray_Base`) | Esri ArcGIS Online Terms of Use (Academic / Hackathon demo) |
 | **Satellite Basemap** | Esri World Imagery (`World_Imagery`) | Esri ArcGIS Online Terms of Use |
 | **Documentary Narration** | Kokoro-82M AI Speech Synthesis (`bm_george` British Documentary Voice) | Apache 2.0 Open Source Model |
 | **Documentary Score** | `happy-beats-business-moves-vol-12-by-ende-dot-app.mp3` | Licensed via `ende.app` Creative Commons Audio Collection |
 | **Audio SFX** | Kenney.nl Audio Packs (`impactBell`, `switch`, `drop`, `mouseclick`) | CC0 1.0 Universal Public Domain |
-| **Compliance Watermark** | `AI-GENERATED VISUALS` (Top persistent banner) | NASA Space Apps Challenge 2026 Super Intelligence Guidelines |
+| **Compliance Watermark** | `AI-GENERATED VISUALS` (Top persistent banner) | Hackathon AI Transparency Guidelines |
 
 ---
 
-*Verified by CLEO Engineering Team • NASA Space Apps Challenge 2026*
+*Verified by CLEO Engineering Team*

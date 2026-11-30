@@ -1,4 +1,4 @@
-# 2026 NASA Space Apps Challenge — Official Submission Package (`EVENT_SUBMISSION.md`)
+# Hackathon Submission Package (`EVENT_SUBMISSION.md`)
 
 ## 1. Project Title
 **CLEO — Unified Earth Fire Intelligence & Historical Burning Activity Platform**
@@ -43,7 +43,7 @@ AI assistance was used for software architecture scaffolding, implementing the P
 - **0:22–0:30 | Anomaly Detection & Provenance Export**: *(Action: Click 'Anomaly Intelligence' -> highlight 2021 peak z-score +2.68 -> click 'Export GeoJSON')* "Using non-parametric Median Absolute Deviation z-scores, CLEO pinpoints unusually elevated burning periods and exports provenance-stamped GeoJSON and CSV intelligence."
 
 ## 8. Seven-Slide Presentation Outline
-1. **Slide 1 — Title & Mission**: *CLEO: Harmonizing 26 Years of NASA MODIS & VIIRS Fire Intelligence* — Positioning, team roles, and challenge objective.
+1. **Slide 1 — Title & Mission**: *CLEO: Harmonizing 26 Years of NASA MODIS & VIIRS Fire Intelligence* — Positioning, team roles, and project objective.
 2. **Slide 2 — The Scientific Problem**: Why raw concatenation fails — `1 km` MODIS (`1.0 km²`) vs. `375 m` VIIRS (`0.14 km²`), the `6.3x–7.7x` detection jump after 2012 ([Majumdar 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12297426/)), incompatible confidence scales (`0–100%` vs. `l/n/h`), and the November 2, 2026 Suomi-NPP decommissioning.
 3. **Slide 3 — CLEO's 8-Stage Harmonization Architecture**: Ingestion -> Source ID -> Schema Normalization -> Quality Control -> Spherical Equal-Area Grid (`Active Cell-Days` & density per `1,000 km²`) -> UTC Temporal Alignment -> Cross-Sensor Co-location -> Historical Aggregation.
 4. **Slide 4 — Interactive Geospatial Map & Local Polygon AOI Engine**: Visual differentiation of MODIS and VIIRS footprints, scan × track pixel geometry, and API bounding-box retrieval vs. exact local polygon ray-casting.
